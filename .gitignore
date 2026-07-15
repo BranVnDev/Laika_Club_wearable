@@ -1,0 +1,20 @@
+node_modules/
+.expo/
+dist/
+android/build/
+android/.gradle/
+android/app/build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# macOS
+.DS_Store
+
+# env
+.env
+.env.local
